@@ -6,17 +6,6 @@
 
   <h1> 30 Days Of React</h1>
 
-  <a class="header-badge" target="_blank" href="https://www.linkedin.com/in/asabeneh/">
-  <img src="https://img.shields.io/badge/style--5eba00.svg?label=LinkedIn&logo=linkedin&style=social">
-  </a>
-
-  <a class="header-badge" target="_blank" href="https://twitter.com/Asabeneh">
-  <img alt="Twitter Follow" src="https://img.shields.io/twitter/follow/asabeneh?style=social">
-  </a>
-
-<sub>Author: <a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-<small> October, 2020</small></sub>
-
 </div>
 
 [Day 1 >>](./01_Day_JavaScript_Refresher/01_javascript_refresher.md)
@@ -57,32 +46,6 @@
 
 🧡🧡🧡 HAPPY CODING 🧡🧡🧡
 
-<!-- <div>
-<small>Support the <strong>author</strong> to create more educational materials</small> <br />  
-<a href = "https://www.paypal.me/asabeneh"><img src='./images/paypal_lg.png' alt='Paypal Logo' style="width:10%"/></a>
-</div> -->
-
----
-<div>
-<h2>💖 Sponsors</h2>
-
-<p>Our amazing sponsors for supporting my open-source contribution and the <strong>30 Days of Challenge</strong> series!</p>
-
-<h3>Current Sponsor</h3>
-<hr />
-Your Company Logo goes here
-</div>
-
-
----
-
-<h3>🙌 Become a Sponsor</h3>
-
-<p>You can support this project by becoming a sponsor on <strong><a href="https://github.com/sponsors/asabeneh">GitHub Sponsors</a></strong> or through <strong><a href="https://www.paypal.me/asabeneh">PayPal</a></strong>.</p>
-
-<p>Every contribution, big or small, makes a huge difference. Thank you for your support! 🌟</p>
-
-</div>
 ---
 
 - [](#)
@@ -183,28 +146,6 @@ git commit -m "chore: exercise level1 complete"
 git push origin exercise-solutions # branch `exercise-solutions` was created earlier
 ```
 
-### Update your Fork Daily
-
-This repo will be updated daily throughout the month. When a new day's content becomes available, you can update your forked copy with the steps below.
-
-```bash
-# 1. switch to master branch
-git checkout master
-# 2. check if your local copy has a link to original `...Asabeneh/30-Days-Of-React.git`
-git remote -v
-# 3. if not, add a link to original, you can choose any name for the link or use `upstream`
-git remote add upstream git@github.com:Asabeneh/30-Days-Of-React.git
-# 4. check again to confirm link added
-git remote -v
-# 5. now you can fetch updates from original repo, assuming you named this `upstream`
-git fetch upstream
-# 6. merge the updates to your local master branch
-git merge upstream/master master
-# 7. push the merged updates to your Forked copy on GitHub
-git push origin master
-```
-
-
 ## Setup
 
 I believe you have the motivation and a strong desire to be a developer, a computer and Internet. In addition to that basic to intermediate level HTML, CSS and JS. If you have those, then you have everything to get started.
@@ -222,15 +163,15 @@ After downloading double click and install
 We can check if node is installed on our local machine by opening our device terminal or command prompt.
 
 ```sh
-asabeneh $ node -v
+cliprompt $ node -v
 v12.14.0
 ```
 
-When making this tutorial I was using node version 12.14.0, but now the recommended version of node.js for download is 12.17.0.
+This tutorial was using node version 12.14.0, but now the recommended version of node.js for download is 12.17.0.
 
 ### Browser
 
-There are many browsers out there. However, I strongly recommend Google Chrome.
+There are many browsers out there. Strongly recommend Google Chrome.
 
 #### Installing Google Chrome
 
